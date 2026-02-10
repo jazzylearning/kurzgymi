@@ -1,0 +1,1597 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZAP2 Kurzzeitgymnasium Zürich – Komplette Prüfungsvorbereitung</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@latest/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@latest/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-gradient { background: linear-gradient(135deg, #1e3a5f 0%, #2d6a9f 50%, #4a90d9 100%); }
+        .section-card { transition: all 0.3s ease; }
+        .section-card:hover { transform: translateY(-2px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        .exercise-box { border-left: 4px solid #2d6a9f; background: #f0f7ff; }
+        .solution-box { border-left: 4px solid #16a34a; background: #f0fdf4; }
+        .hard-badge { background: #dc2626; color: white; font-size: 0.7rem; padding: 2px 8px; border-radius: 12px; }
+        .medium-badge { background: #f59e0b; color: white; font-size: 0.7rem; padding: 2px 8px; border-radius: 12px; }
+        .theory-highlight { background: linear-gradient(to right, #eff6ff, #dbeafe); border-radius: 8px; padding: 1.5rem; margin: 1rem 0; }
+        .toc-item { transition: all 0.2s; }
+        .toc-item:hover { padding-left: 1.5rem; color: #2d6a9f; }
+        details summary { cursor: pointer; font-weight: 600; padding: 0.75rem; border-radius: 0.5rem; }
+        details summary:hover { background: #f0f7ff; }
+        details[open] summary { background: #dbeafe; }
+        .formula-box { background: #fefce8; border: 2px solid #fbbf24; border-radius: 8px; padding: 1rem; margin: 0.5rem 0; text-align: center; font-size: 1.1rem; }
+        table.grammar-table { width: 100%; border-collapse: collapse; }
+        table.grammar-table th { background: #2d6a9f; color: white; padding: 10px; text-align: left; }
+        table.grammar-table td { border: 1px solid #ddd; padding: 8px; }
+        table.grammar-table tr:nth-child(even) { background: #f9fafb; }
+        .print-friendly { }
+        @media print { .no-print { display: none; } }
+        .progress-tracker { position: fixed; top: 0; left: 0; height: 4px; background: #2d6a9f; z-index: 9999; transition: width 0.1s; }
+    </style>
+</head>
+<body class="bg-base-100">
+
+<div class="progress-tracker" id="progressBar"></div>
+
+<!-- HERO -->
+<div class="hero-gradient text-white py-16">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+        <div class="badge badge-warning badge-lg mb-4">Kanton Zürich – ZAP2</div>
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Kurzzeitgymnasium<br>Prüfungsvorbereitung</h1>
+        <p class="text-xl opacity-90 mb-2">Zentrale Aufnahmeprüfung (ZAP) ab 2. Sekundarschule, Stufe A</p>
+        <p class="opacity-75">Basierend auf den offiziellen Prüfungsanforderungen des Bildungsrats Kanton Zürich (gültig ab 1. August 2022)</p>
+        <div class="flex flex-wrap justify-center gap-4 mt-8">
+            <a href="#deutsch" class="btn btn-warning btn-lg">📝 Deutsch</a>
+            <a href="#mathematik" class="btn btn-info btn-lg">📐 Mathematik</a>
+            <a href="#uebersicht" class="btn btn-ghost btn-lg text-white border-white">📋 Prüfungsübersicht</a>
+        </div>
+    </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="max-w-6xl mx-auto px-4 py-8">
+
+<!-- ============================================================ -->
+<!-- PRÜFUNGSÜBERSICHT -->
+<!-- ============================================================ -->
+<section id="uebersicht" class="mb-16">
+    <h2 class="text-3xl font-bold mb-6 flex items-center gap-3">📋 Prüfungsübersicht</h2>
+
+    <div class="grid md:grid-cols-2 gap-6 mb-8">
+        <div class="card bg-base-200 shadow-lg section-card">
+            <div class="card-body">
+                <h3 class="card-title text-primary">🗓️ Prüfungstermin 2026</h3>
+                <p class="text-2xl font-bold">Montag, 2. März 2026</p>
+                <p>Ab 09:00 Uhr an der gewählten Mittelschule</p>
+            </div>
+        </div>
+        <div class="card bg-base-200 shadow-lg section-card">
+            <div class="card-body">
+                <h3 class="card-title text-primary">✅ Bestehensgrenze</h3>
+                <p><strong>Mit Vorleistungsnote:</strong> mind. <span class="text-xl font-bold text-success">4.75</span></p>
+                <p><strong>Ohne Vorleistungsnote:</strong> mind. <span class="text-xl font-bold text-success">4.50</span></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="overflow-x-auto mb-8">
+        <table class="table table-zebra w-full">
+            <thead>
+                <tr class="bg-primary text-white">
+                    <th>Prüfungsteil</th><th>Zeit</th><th>Dauer</th><th>Gewichtung</th><th>Hilfsmittel</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Deutsch: Sprachbetrachtung & Textverständnis</td><td>09:00–09:45</td><td>45 Min.</td><td>¼ der Prüfungsnote (25%)</td><td>Keine</td></tr>
+                <tr><td>Mathematik</td><td>10:15–11:45</td><td>90 Min.</td><td>½ der Prüfungsnote (50%)</td><td>Taschenrechner, Zirkel, Geodreieck, Massstab</td></tr>
+                <tr><td>Deutsch: Verfassen eines Textes (Aufsatz)</td><td>13:15–14:45</td><td>90 Min.</td><td>¼ der Prüfungsnote (25%)</td><td>Duden / Schweizer Schülerduden</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="alert alert-info shadow-lg mb-8">
+        <div>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" class="stroke-current shrink-0 w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            <div>
+                <h3 class="font-bold">Vorleistungsnote (Erfahrungsnote)</h3>
+                <p>Für Schüler/innen der öffentlichen Zürcher Sek A (ohne Anforderungsstufen oder alle Fächer in höchster Stufe) zählt das Januarzeugnis der 2. Sek. Die Vorleistungsnote setzt sich zu je ⅕ zusammen aus: <strong>Deutsch, Mathematik (⅔ Arithmetik/Algebra + ⅓ Geometrie), Französisch, Englisch, Natur & Technik</strong>.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="alert alert-warning shadow-lg">
+        <div>
+            <strong>Prüfungsstoff-Grundlage:</strong> Lehrplan 21 des Kantons Zürich bis Ende 1. Semester der 2. Sekundarklasse (= Ende 3. Semester Sekundarschule). Lehrmittel: Obligatorische Sekundarschul-Lehrmittel des Kantons Zürich.
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- INHALTSVERZEICHNIS -->
+<!-- ============================================================ -->
+<section class="mb-16 no-print">
+    <h2 class="text-3xl font-bold mb-6">📑 Inhaltsverzeichnis</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+        <div class="card bg-warning/10 shadow">
+            <div class="card-body">
+                <h3 class="card-title">📝 DEUTSCH</h3>
+                <ul class="space-y-1 text-sm">
+                    <li class="toc-item"><a href="#d-aufsatz" class="link">1. Verfassen eines Textes (Aufsatz)</a></li>
+                    <li class="toc-item"><a href="#d-textverstaendnis" class="link">2. Textverständnis</a></li>
+                    <li class="toc-item"><a href="#d-sprachbetrachtung" class="link">3. Sprachbetrachtung</a></li>
+                    <li class="toc-item"><a href="#d-wortschatz" class="link">3.1 Wortschatz</a></li>
+                    <li class="toc-item"><a href="#d-grammatik" class="link">3.2 Grammatik</a></li>
+                    <li class="toc-item"><a href="#d-wortlehre" class="link">3.2.1 Wortlehre (Wortarten)</a></li>
+                    <li class="toc-item"><a href="#d-satzlehre" class="link">3.2.2 Satzlehre</a></li>
+                    <li class="toc-item"><a href="#d-uebungen" class="link">Übungsaufgaben Deutsch</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card bg-info/10 shadow">
+            <div class="card-body">
+                <h3 class="card-title">📐 MATHEMATIK</h3>
+                <ul class="space-y-1 text-sm">
+                    <li class="toc-item"><a href="#m-arithmetik" class="link">1. Arithmetik (Zahl)</a></li>
+                    <li class="toc-item"><a href="#m-algebra" class="link">2. Algebra (Variable)</a></li>
+                    <li class="toc-item"><a href="#m-statistik" class="link">3. Statistik & Wahrscheinlichkeit</a></li>
+                    <li class="toc-item"><a href="#m-groessen" class="link">4. Grössen & Masse</a></li>
+                    <li class="toc-item"><a href="#m-funktionen" class="link">5. Funktionale Zusammenhänge</a></li>
+                    <li class="toc-item"><a href="#m-abbildungen" class="link">6. Abbildungen & Symmetrien</a></li>
+                    <li class="toc-item"><a href="#m-ebene" class="link">7. Geometrie in der Ebene</a></li>
+                    <li class="toc-item"><a href="#m-raum" class="link">8. Geometrie im Raum</a></li>
+                    <li class="toc-item"><a href="#m-uebungen" class="link">Übungsaufgaben Mathematik</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- ==================== DEUTSCH ================================ -->
+<!-- ============================================================ -->
+<section id="deutsch" class="mb-20">
+    <div class="divider divider-warning text-3xl font-bold">📝 DEUTSCH</div>
+
+    <!-- AUFSATZ -->
+    <div id="d-aufsatz" class="mb-12">
+        <h2 class="text-2xl font-bold mb-4 text-warning">1. Verfassen eines Textes (Aufsatz) – 90 Minuten</h2>
+        <p class="mb-4">Der Aufsatz macht <strong>25% der Prüfungsnote</strong> aus. Du erhältst mehrere Themen zur Auswahl und wählst eines davon. Erlaubtes Hilfsmittel: <strong>Duden «Rechtschreibung»</strong> oder <strong>Schweizer Schülerduden</strong>.</p>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Die vier Textsorten</h3>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="card bg-white shadow-sm">
+                    <div class="card-body p-4">
+                        <h4 class="font-bold text-warning">📖 Erzählung</h4>
+                        <ul class="text-sm space-y-1 list-disc ml-4">
+                            <li>Spannungsbogen: Einleitung → Aufbau → Höhepunkt → Auflösung</li>
+                            <li>Erzählperspektive konsequent beibehalten (Ich- oder Er/Sie-Perspektive)</li>
+                            <li>Zeitform: meist Präteritum</li>
+                            <li>Lebendige, anschauliche Sprache (Adjektive, wörtliche Rede, Vergleiche)</li>
+                            <li>Innere Gedanken und Gefühle einbauen</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card bg-white shadow-sm">
+                    <div class="card-body p-4">
+                        <h4 class="font-bold text-warning">📋 Bericht</h4>
+                        <ul class="text-sm space-y-1 list-disc ml-4">
+                            <li>Sachlich, neutral, informativ</li>
+                            <li>W-Fragen beantworten: Wer? Was? Wann? Wo? Wie? Warum?</li>
+                            <li>Zeitform: Präteritum</li>
+                            <li>Chronologische Reihenfolge</li>
+                            <li>Keine persönliche Meinung, keine wörtliche Rede</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card bg-white shadow-sm">
+                    <div class="card-body p-4">
+                        <h4 class="font-bold text-warning">🔍 Beschreibung</h4>
+                        <ul class="text-sm space-y-1 list-disc ml-4">
+                            <li>Genaue, detaillierte Darstellung</li>
+                            <li>Logische Reihenfolge (z.B. oben → unten, aussen → innen)</li>
+                            <li>Zeitform: Präsens</li>
+                            <li>Treffende Adjektive und Fachbegriffe</li>
+                            <li>Sachlich, präzise, keine Wertungen</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card bg-white shadow-sm">
+                    <div class="card-body p-4">
+                        <h4 class="font-bold text-warning">💬 Argumentation / Stellungnahme</h4>
+                        <ul class="text-sm space-y-1 list-disc ml-4">
+                            <li>Eigene Meinung klar formulieren und begründen</li>
+                            <li>Pro- und Contra-Argumente abwägen</li>
+                            <li>Argumente mit Beispielen stützen</li>
+                            <li>Zeitform: Präsens</li>
+                            <li>Einleitung → These → Argumente → Schlussfolgerung</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="theory-highlight mt-6">
+            <h3 class="font-bold text-lg mb-3">📌 Bewertungskriterien</h3>
+            <div class="grid md:grid-cols-3 gap-4">
+                <div class="text-center p-4 bg-white rounded-lg shadow-sm">
+                    <div class="text-3xl mb-2">📝</div>
+                    <h4 class="font-bold">Inhalt</h4>
+                    <p class="text-sm">Thema getroffen, Ideen entwickelt, Beispiele, Zusammenhang, Reflexion, logischer Aufbau</p>
+                </div>
+                <div class="text-center p-4 bg-white rounded-lg shadow-sm">
+                    <div class="text-3xl mb-2">🎨</div>
+                    <h4 class="font-bold">Stil / Ausdruck</h4>
+                    <p class="text-sm">Abwechslungsreiche Sprache, treffende Wortwahl, bildhafte Ausdrücke, passende Textsorte</p>
+                </div>
+                <div class="text-center p-4 bg-white rounded-lg shadow-sm">
+                    <div class="text-3xl mb-2">✅</div>
+                    <h4 class="font-bold">Sprachrichtigkeit</h4>
+                    <p class="text-sm">Rechtschreibung, Grammatik, Satzzeichen, korrekte Zeitformen, Satzbau</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="theory-highlight mt-6">
+            <h3 class="font-bold text-lg mb-3">💡 Tipps für einen guten Aufsatz</h3>
+            <ol class="list-decimal ml-6 space-y-2">
+                <li><strong>Planung (ca. 10 Min.):</strong> Lies die Aufgabe genau. Erstelle eine Stichwortliste oder Mindmap. Erstelle eine Gliederung (Einleitung – Hauptteil – Schluss).</li>
+                <li><strong>Schreiben (ca. 65 Min.):</strong> Halte dich an deine Gliederung. Verwende abwechslungsreiche Satzanfänge. Nutze Verknüpfungswörter (deshalb, trotzdem, ausserdem, hingegen, folglich).</li>
+                <li><strong>Überarbeiten (ca. 15 Min.):</strong> Lies den Text laut (im Kopf) durch. Prüfe: Rechtschreibung, Kommas, Zeitform-Konsistenz, Wiederholungen, Widersprüche.</li>
+                <li><strong>Umfang:</strong> Mind. 1.5–2 Seiten handgeschrieben.</li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- TEXTVERSTÄNDNIS -->
+    <div id="d-textverstaendnis" class="mb-12">
+        <h2 class="text-2xl font-bold mb-4 text-warning">2. Textverständnis – Teil der 45-Minuten-Prüfung</h2>
+        <p class="mb-4">Du erhältst einen literarischen Text oder Sachtext und beantwortest Fragen dazu. <strong>Keine Hilfsmittel</strong> erlaubt.</p>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Was wird geprüft?</h3>
+            <ul class="list-disc ml-6 space-y-2">
+                <li><strong>Text genau erfassen:</strong> Informationen aus dem Text entnehmen, Details erkennen</li>
+                <li><strong>Inhaltsfragen beantworten:</strong> Was passiert? Wer sind die Figuren? Wo/Wann spielt die Handlung?</li>
+                <li><strong>Sprachliche Form verstehen:</strong> Warum hat der Autor dieses Wort gewählt? Was bedeutet der Ausdruck im Kontext?</li>
+                <li><strong>Textabsicht erkennen:</strong> Will der Text informieren, unterhalten, überzeugen, kritisieren?</li>
+                <li><strong>Kernaussage / Pointe verstehen:</strong> Was ist die zentrale Botschaft?</li>
+                <li><strong>Zwischen Realität und Fiktion unterscheiden</strong></li>
+                <li><strong>Textinhalt kritisch reflektieren:</strong> Eigene Meinung zum Text formulieren</li>
+                <li><strong>Interpretation:</strong> Was steckt «zwischen den Zeilen»? Symbolik, übertragene Bedeutung</li>
+            </ul>
+        </div>
+
+        <div class="theory-highlight mt-6">
+            <h3 class="font-bold text-lg mb-3">💡 Tipps für das Textverständnis</h3>
+            <ol class="list-decimal ml-6 space-y-2">
+                <li>Lies den Text <strong>zweimal</strong>: einmal komplett, einmal mit Unterstreichungen.</li>
+                <li>Markiere <strong>Schlüsselwörter</strong> und unbekannte Begriffe.</li>
+                <li>Beantworte Fragen <strong>in ganzen Sätzen</strong> (nicht nur Stichwörter).</li>
+                <li>Belege deine Antworten mit <strong>Textstellen</strong> (Zeilen angeben).</li>
+                <li>Achte auf die <strong>Punkte pro Frage</strong> – mehr Punkte = ausführlichere Antwort erwartet.</li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- SPRACHBETRACHTUNG -->
+    <div id="d-sprachbetrachtung" class="mb-12">
+        <h2 class="text-2xl font-bold mb-4 text-warning">3. Sprachbetrachtung – Teil der 45-Minuten-Prüfung</h2>
+
+        <!-- WORTSCHATZ -->
+        <div id="d-wortschatz" class="mb-8">
+            <h3 class="text-xl font-bold mb-3">3.1 Wortschatz</h3>
+            <div class="theory-highlight">
+                <h4 class="font-bold mb-2">Oberbegriffe und Unterbegriffe (Hierarchisierung)</h4>
+                <p class="mb-2">Begriffe lassen sich in Hierarchien ordnen:</p>
+                <div class="bg-white p-3 rounded-lg mb-4">
+                    <p class="text-center"><strong>Lebewesen</strong> → Tier → Säugetier → Hund → Pudel</p>
+                    <p class="text-center"><strong>Fahrzeug</strong> → Landfahrzeug → Auto → Sportwagen → Ferrari</p>
+                </div>
+
+                <h4 class="font-bold mb-2">Wortfamilien</h4>
+                <p class="mb-2">Wörter mit <strong>gleichem Wortstamm</strong>:</p>
+                <div class="bg-white p-3 rounded-lg mb-4">
+                    <p><strong>fahr-</strong>: fahren, Fahrer, Fahrt, Fähre, erfahren, Abfahrt, Einfahrt, Gefährt</p>
+                    <p><strong>schreib-</strong>: schreiben, Schreiber, Schrift, beschreiben, Beschreibung, vorschreiben</p>
+                </div>
+
+                <h4 class="font-bold mb-2">Wortfelder</h4>
+                <p class="mb-2">Wörter mit <strong>ähnlicher Bedeutung</strong> (Synonyme im weiteren Sinn):</p>
+                <div class="bg-white p-3 rounded-lg mb-4">
+                    <p><strong>sagen:</strong> sprechen, flüstern, rufen, brüllen, murmeln, erwidern, behaupten, fragen</p>
+                    <p><strong>gehen:</strong> laufen, schreiten, wandern, schlendern, trotten, eilen, rennen, spazieren</p>
+                </div>
+
+                <h4 class="font-bold mb-2">Redewendungen und Sprichwörter</h4>
+                <div class="bg-white p-3 rounded-lg">
+                    <ul class="space-y-1 text-sm">
+                        <li>«jemandem eine Abfuhr erteilen» = jemanden zurückweisen</li>
+                        <li>«ins Fettnäpfchen treten» = etwas Peinliches sagen/tun</li>
+                        <li>«den Nagel auf den Kopf treffen» = genau das Richtige sagen</li>
+                        <li>«etwas auf die lange Bank schieben» = etwas aufschieben</li>
+                        <li>«jemandem Steine in den Weg legen» = jemanden behindern</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- GRAMMATIK -->
+        <div id="d-grammatik" class="mb-8">
+            <h3 class="text-xl font-bold mb-3">3.2 Grammatik</h3>
+
+            <!-- WORTLEHRE -->
+            <div id="d-wortlehre" class="mb-8">
+                <h4 class="text-lg font-bold mb-3 text-warning">3.2.1 Wortlehre (Wortarten)</h4>
+
+                <!-- VERB -->
+                <details class="mb-4 border rounded-lg" open>
+                    <summary class="text-lg">🔵 Das Verb (Tunwort / Zeitwort)</summary>
+                    <div class="p-4">
+                        <h5 class="font-bold mb-2">Zeitformen (Tempus)</h5>
+                        <table class="grammar-table mb-4">
+                            <thead>
+                                <tr><th>Zeitform</th><th>Beispiel</th><th>Verwendung</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td><strong>Präsens</strong></td><td>Ich <em>lerne</em> für die Prüfung.</td><td>Gegenwart, allgemeine Aussagen</td></tr>
+                                <tr><td><strong>Präteritum</strong></td><td>Ich <em>lernte</em> gestern.</td><td>Vergangenheit (Schriftsprache, Erzählen)</td></tr>
+                                <tr><td><strong>Perfekt</strong></td><td>Ich <em>habe</em> viel <em>gelernt</em>.</td><td>Vergangenheit (Mündlich, Berichte)</td></tr>
+                                <tr><td><strong>Plusquamperfekt</strong></td><td>Ich <em>hatte</em> schon <em>gelernt</em>.</td><td>Vorvergangenheit (vor einem anderen Ereignis)</td></tr>
+                                <tr><td><strong>Futur I</strong></td><td>Ich <em>werde</em> morgen <em>lernen</em>.</td><td>Zukunft, Vorhaben</td></tr>
+                            </tbody>
+                        </table>
+
+                        <h5 class="font-bold mb-2">Modalformen (Modus) – nur bestimmen!</h5>
+                        <table class="grammar-table mb-4">
+                            <thead>
+                                <tr><th>Modus</th><th>Beispiel</th><th>Verwendung</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td><strong>Indikativ</strong> (Wirklichkeitsform)</td><td>Er <em>kommt</em> morgen.</td><td>Tatsachen, Realität</td></tr>
+                                <tr><td><strong>Imperativ</strong> (Befehlsform)</td><td><em>Komm</em> sofort!</td><td>Aufforderungen, Befehle</td></tr>
+                                <tr><td><strong>Konjunktiv I</strong></td><td>Er sagte, er <em>komme</em> morgen.</td><td>Indirekte Rede</td></tr>
+                                <tr><td><strong>Konjunktiv II</strong></td><td>Wenn er <em>käme</em>, wäre ich froh.</td><td>Wünsche, irreale Bedingungen</td></tr>
+                            </tbody>
+                        </table>
+
+                        <h5 class="font-bold mb-2">Aktiv und Passiv – nur bestimmen!</h5>
+                        <div class="bg-white p-3 rounded-lg mb-4">
+                            <p><strong>Aktiv:</strong> Der Schüler <em>löst</em> die Aufgabe. (Wer tut etwas?)</p>
+                            <p><strong>Passiv:</strong> Die Aufgabe <em>wird gelöst</em>. (Was geschieht mit etwas?)</p>
+                            <p class="text-sm mt-2">Erkennungsmerkmal Passiv: Form von «werden» + Partizip II</p>
+                        </div>
+
+                        <h5 class="font-bold mb-2">Hilfsverben</h5>
+                        <p>Die drei Hilfsverben sind: <strong>sein, haben, werden</strong>. Sie helfen bei der Bildung zusammengesetzter Zeitformen und des Passivs.</p>
+                    </div>
+                </details>
+
+                <!-- NOMEN -->
+                <details class="mb-4 border rounded-lg">
+                    <summary class="text-lg">🟢 Das Nomen (Substantiv / Namenwort)</summary>
+                    <div class="p-4">
+                        <h5 class="font-bold mb-2">Genus (Geschlecht)</h5>
+                        <table class="grammar-table mb-4">
+                            <thead><tr><th>Genus</th><th>Artikel</th><th>Beispiele</th></tr></thead>
+                            <tbody>
+                                <tr><td><strong>maskulin</strong> (männlich)</td><td>der</td><td>der Tisch, der Hund, der Lehrer</td></tr>
+                                <tr><td><strong>feminin</strong> (weiblich)</td><td>die</td><td>die Lampe, die Katze, die Lehrerin</td></tr>
+                                <tr><td><strong>Neutrum</strong> (sächlich)</td><td>das</td><td>das Buch, das Kind, das Haus</td></tr>
+                            </tbody>
+                        </table>
+
+                        <h5 class="font-bold mb-2">Numerus (Zahl)</h5>
+                        <p><strong>Singular</strong> (Einzahl): das Buch &nbsp;|&nbsp; <strong>Plural</strong> (Mehrzahl): die Bücher</p>
+
+                        <h5 class="font-bold mt-4 mb-2">Kasus (Fall) – Die vier Fälle</h5>
+                        <table class="grammar-table">
+                            <thead><tr><th>Fall</th><th>Frage</th><th>Beispiel</th></tr></thead>
+                            <tbody>
+                                <tr><td><strong>Nominativ</strong> (1. Fall)</td><td>Wer oder was?</td><td><em>Der Hund</em> bellt.</td></tr>
+                                <tr><td><strong>Genitiv</strong> (2. Fall)</td><td>Wessen?</td><td>Das Fell <em>des Hundes</em> glänzt.</td></tr>
+                                <tr><td><strong>Dativ</strong> (3. Fall)</td><td>Wem?</td><td>Ich gebe <em>dem Hund</em> einen Knochen.</td></tr>
+                                <tr><td><strong>Akkusativ</strong> (4. Fall)</td><td>Wen oder was?</td><td>Ich sehe <em>den Hund</em>.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </details>
+
+                <!-- ADJEKTIV -->
+                <details class="mb-4 border rounded-lg">
+                    <summary class="text-lg">🟡 Das Adjektiv (Eigenschaftswort)</summary>
+                    <div class="p-4">
+                        <h5 class="font-bold mb-2">Vergleichsformen (Steigerung / Komparation)</h5>
+                        <table class="grammar-table mb-4">
+                            <thead><tr><th>Stufe</th><th>Beispiel «gross»</th><th>Beispiel «gut»</th></tr></thead>
+                            <tbody>
+                                <tr><td><strong>Positiv</strong> (Grundstufe)</td><td>gross</td><td>gut</td></tr>
+                                <tr><td><strong>Komparativ</strong> (Vergleichsstufe)</td><td>grösser</td><td>besser</td></tr>
+                                <tr><td><strong>Superlativ</strong> (Höchststufe)</td><td>am grössten</td><td>am besten</td></tr>
+                            </tbody>
+                        </table>
+                        <p>Adjektive werden wie Nomen <strong>dekliniert</strong> (nach Numerus und Kasus verändert): ein guter Schüler, eines guten Schülers, einem guten Schüler.</p>
+                    </div>
+                </details>
+
+                <!-- PRONOMEN -->
+                <details class="mb-4 border rounded-lg">
+                    <summary class="text-lg">🟠 Das Pronomen (Fürwort)</summary>
+                    <div class="p-4">
+                        <p class="mb-4"><strong>Wichtig für ZAP2:</strong> Pronomen müssen als solche <strong>erkannt</strong> werden. Eine Unterscheidung in Unterarten (Personalpronomen, Possessivpronomen etc.) ist <strong>nicht</strong> verlangt!</p>
+                        <h5 class="font-bold mb-2">Pronomen erkennen</h5>
+                        <p class="mb-2">Pronomen stehen <strong>anstelle eines Nomens</strong> oder begleiten es:</p>
+                        <div class="bg-white p-3 rounded-lg">
+                            <ul class="space-y-1">
+                                <li><strong>ich, du, er, sie, es, wir, ihr, sie</strong> (Personalpronomen)</li>
+                                <li><strong>mein, dein, sein, ihr, unser, euer</strong> (Possessivpronomen)</li>
+                                <li><strong>dieser, jener, welcher, jeder, alle</strong> (Demonstrativ-/Indefinitpronomen)</li>
+                                <li><strong>sich, mich, dich</strong> (Reflexivpronomen)</li>
+                                <li><strong>der, die, das</strong> (als Relativpronomen in Nebensätzen: «Der Hund, <em>der</em> bellt, beisst nicht.»)</li>
+                            </ul>
+                        </div>
+                        <p class="mt-3">Pronomen werden ebenfalls dekliniert: ich → meiner → mir → mich</p>
+                    </div>
+                </details>
+
+                <!-- PARTIKEL -->
+                <details class="mb-4 border rounded-lg">
+                    <summary class="text-lg">🔴 Die Partikeln</summary>
+                    <div class="p-4">
+                        <p class="mb-3">Partikeln sind <strong>unveränderliche Wörter</strong> (sie werden nicht dekliniert oder konjugiert).</p>
+
+                        <h5 class="font-bold mb-2">Präposition (Verhältniswort)</h5>
+                        <p class="mb-2">Steht vor einem Nomen und bestimmt den Fall:</p>
+                        <div class="bg-white p-3 rounded-lg mb-4">
+                            <p><strong>Beispiele:</strong> in, an, auf, unter, über, neben, zwischen, vor, hinter, mit, bei, nach, zu, von, seit, aus, wegen, trotz, während, statt</p>
+                            <p class="text-sm mt-2"><em>Er steht <strong>auf</strong> dem Tisch.</em> | <em>Sie geht <strong>in</strong> die Schule.</em></p>
+                        </div>
+
+                        <h5 class="font-bold mb-2">Konjunktion (Bindewort)</h5>
+                        <p class="mb-2">Verbindet Wörter, Satzglieder oder ganze Sätze:</p>
+                        <div class="bg-white p-3 rounded-lg mb-4">
+                            <p><strong>Nebenordnend:</strong> und, oder, aber, denn, sondern, doch</p>
+                            <p><strong>Unterordnend:</strong> weil, dass, obwohl, wenn, als, damit, ob, nachdem, bevor, während, seit</p>
+                        </div>
+
+                        <h5 class="font-bold mb-2">Übrige Partikeln (nur als Partikel erkennen)</h5>
+                        <div class="bg-white p-3 rounded-lg">
+                            <p><strong>Adverbien:</strong> hier, dort, heute, gestern, sehr, vielleicht, deshalb, trotzdem, jedoch</p>
+                            <p><strong>Interjektionen:</strong> oh, ach, pfui, hurra, nanu</p>
+                        </div>
+                    </div>
+                </details>
+            </div>
+
+            <!-- SATZLEHRE -->
+            <div id="d-satzlehre" class="mb-8">
+                <h4 class="text-lg font-bold mb-3 text-warning">3.2.2 Satzlehre</h4>
+
+                <details class="mb-4 border rounded-lg" open>
+                    <summary class="text-lg">Verbale Teile</summary>
+                    <div class="p-4">
+                        <table class="grammar-table">
+                            <thead><tr><th>Verbaler Teil</th><th>Erklärung</th><th>Beispiel</th></tr></thead>
+                            <tbody>
+                                <tr><td><strong>Personalform</strong></td><td>Das konjugierte Verb (verändert nach Person und Zeit)</td><td>Er <em><u>liest</u></em> ein Buch.</td></tr>
+                                <tr><td><strong>Infinitiv</strong></td><td>Die Grundform des Verbs</td><td>Er will ein Buch <em><u>lesen</u></em>.</td></tr>
+                                <tr><td><strong>Partizip II</strong></td><td>Die Mittelwortform (ge-...-t / ge-...-en)</td><td>Er hat ein Buch <em><u>gelesen</u></em>.</td></tr>
+                                <tr><td><strong>Verbzusatz</strong></td><td>Abtrennbarer Teil eines Verbs</td><td>Er räumt sein Zimmer <em><u>auf</u></em>. (aufräumen)</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </details>
+
+                <details class="mb-4 border rounded-lg">
+                    <summary class="text-lg">Satzglieder</summary>
+                    <div class="p-4">
+                        <p class="mb-3">Für die ZAP2 musst du <strong>Subjekt</strong> und <strong>Objekte</strong> unterscheiden können.</p>
+
+                        <table class="grammar-table mb-4">
+                            <thead><tr><th>Satzglied</th><th>Frage</th><th>Beispiel</th></tr></thead>
+                            <tbody>
+                                <tr><td><strong>Subjekt</strong></td><td>Wer oder was?</td><td><u><em>Der Schüler</em></u> löst die Aufgabe.</td></tr>
+                                <tr><td><strong>Akkusativobjekt</strong></td><td>Wen oder was?</td><td>Der Schüler löst <u><em>die Aufgabe</em></u>.</td></tr>
+                                <tr><td><strong>Dativobjekt</strong></td><td>Wem?</td><td>Er hilft <u><em>seinem Freund</em></u>.</td></tr>
+                                <tr><td><strong>Genitivobjekt</strong></td><td>Wessen?</td><td>Wir gedenken <u><em>der Verstorbenen</em></u>.</td></tr>
+                            </tbody>
+                        </table>
+
+                        <div class="alert alert-info">
+                            <strong>Tipp:</strong> Um Satzglieder zu finden, verwende die <strong>Verschiebeprobe</strong> (Umstellprobe): Was zusammen verschoben werden kann, bildet ein Satzglied.
+                        </div>
+                    </div>
+                </details>
+
+                <details class="mb-4 border rounded-lg">
+                    <summary class="text-lg">Satzzeichen</summary>
+                    <div class="p-4">
+                        <p class="mb-3">Für die ZAP2 musst du folgende Satzzeichen korrekt setzen können:</p>
+                        <ul class="list-disc ml-6 space-y-2">
+                            <li><strong>Punkt (.)</strong> – am Satzende</li>
+                            <li><strong>Fragezeichen (?)</strong> – bei Fragen</li>
+                            <li><strong>Ausrufezeichen (!)</strong> – bei Ausrufen, Befehlen</li>
+                            <li><strong>Komma (,)</strong> bei:
+                                <ul class="list-disc ml-6 mt-1">
+                                    <li>Aufzählungen: <em>Äpfel, Birnen, Bananen und Orangen</em></li>
+                                    <li>Zwischen übersichtlichen Verbgruppen (Teilsätzen): <em>Er liest ein Buch, und sie schreibt einen Brief.</em></li>
+                                </ul>
+                            </li>
+                            <li><strong>Anführungszeichen (« »)</strong> bei wörtlicher Rede: <em>Er sagte: «Ich komme morgen.»</em></li>
+                        </ul>
+                    </div>
+                </details>
+
+                <details class="mb-4 border rounded-lg">
+                    <summary class="text-lg">Direkte und indirekte Rede</summary>
+                    <div class="p-4">
+                        <h5 class="font-bold mb-2">Direkte Rede</h5>
+                        <div class="bg-white p-3 rounded-lg mb-4">
+                            <p>Er sagte: <strong>«Ich komme morgen.»</strong></p>
+                            <p><strong>«Ich komme morgen»</strong>, sagte er.</p>
+                        </div>
+
+                        <h5 class="font-bold mb-2">Indirekte Rede (mit Konjunktiv I)</h5>
+                        <div class="bg-white p-3 rounded-lg">
+                            <p>Er sagte, er <strong>komme</strong> morgen.</p>
+                            <p>Sie behauptete, sie <strong>habe</strong> nichts gesehen.</p>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </div>
+
+    <!-- DEUTSCH ÜBUNGEN -->
+    <div id="d-uebungen" class="mb-12">
+        <h2 class="text-2xl font-bold mb-6 text-warning">✏️ Übungsaufgaben Deutsch</h2>
+
+        <!-- Übung 1: Wortarten -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 1: Wortarten bestimmen</h3>
+            <p class="mb-3">Bestimme die Wortart der unterstrichenen Wörter:</p>
+            <ol class="list-decimal ml-6 space-y-2">
+                <li>Der <u><strong>schnelle</strong></u> Fuchs springt über den Zaun.</li>
+                <li>Sie hat <u><strong>gestern</strong></u> einen Brief geschrieben.</li>
+                <li><u><strong>Trotz</strong></u> des Regens gingen wir spazieren.</li>
+                <li>Er <u><strong>schreibt</strong></u> einen langen Aufsatz.</li>
+                <li><u><strong>Jeder</strong></u> muss sich anstrengen.</li>
+                <li>Die Katze schläft <u><strong>auf</strong></u> dem Sofa.</li>
+                <li>Sie wollte kommen, <u><strong>aber</strong></u> sie war krank.</li>
+                <li>Das war <u><strong>sein</strong></u> grösster Fehler.</li>
+            </ol>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <ol class="list-decimal ml-6 space-y-1">
+                    <li><strong>schnelle</strong> → Adjektiv (Eigenschaftswort, hier im Positiv)</li>
+                    <li><strong>gestern</strong> → Partikel (Adverb – als Partikel erkennen)</li>
+                    <li><strong>Trotz</strong> → Partikel / Präposition (mit Genitiv: trotz des Regens)</li>
+                    <li><strong>schreibt</strong> → Verb (Personalform, 3. Person Singular, Präsens, Indikativ, Aktiv)</li>
+                    <li><strong>Jeder</strong> → Pronomen</li>
+                    <li><strong>auf</strong> → Partikel / Präposition</li>
+                    <li><strong>aber</strong> → Partikel / Konjunktion (nebenordnend)</li>
+                    <li><strong>sein</strong> → Pronomen (Possessivpronomen – aber bei ZAP2 reicht: Pronomen)</li>
+                </ol>
+            </div>
+        </details>
+
+        <!-- Übung 2: Zeitformen -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 2: Zeitformen bestimmen und bilden</h3>
+            <p class="mb-3">a) Bestimme die Zeitform:</p>
+            <ol class="list-decimal ml-6 space-y-1">
+                <li>Sie hatte den Brief schon geschrieben.</li>
+                <li>Morgen werden wir ins Kino gehen.</li>
+                <li>Der Lehrer erklärte die Aufgabe.</li>
+                <li>Ich habe das Buch gelesen.</li>
+                <li>Die Sonne scheint.</li>
+            </ol>
+            <p class="mt-3 mb-3">b) Setze den Satz «Er fährt mit dem Zug nach Bern» in alle fünf Zeitformen:</p>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <p class="font-bold">a) Zeitformen:</p>
+                <ol class="list-decimal ml-6 space-y-1">
+                    <li>Plusquamperfekt (hatte … geschrieben)</li>
+                    <li>Futur I (werden … gehen)</li>
+                    <li>Präteritum (erklärte)</li>
+                    <li>Perfekt (habe … gelesen)</li>
+                    <li>Präsens (scheint)</li>
+                </ol>
+                <p class="font-bold mt-3">b) Alle Zeitformen:</p>
+                <ul class="list-disc ml-6 space-y-1">
+                    <li><strong>Präsens:</strong> Er fährt mit dem Zug nach Bern.</li>
+                    <li><strong>Präteritum:</strong> Er fuhr mit dem Zug nach Bern.</li>
+                    <li><strong>Perfekt:</strong> Er ist mit dem Zug nach Bern gefahren.</li>
+                    <li><strong>Plusquamperfekt:</strong> Er war mit dem Zug nach Bern gefahren.</li>
+                    <li><strong>Futur I:</strong> Er wird mit dem Zug nach Bern fahren.</li>
+                </ul>
+            </div>
+        </details>
+
+        <!-- Übung 3: Fälle -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 3: Fälle bestimmen <span class="medium-badge">mittel</span></h3>
+            <p class="mb-3">Bestimme den Fall der unterstrichenen Wortgruppen:</p>
+            <ol class="list-decimal ml-6 space-y-2">
+                <li><u>Der Schüler</u> besteht die Prüfung.</li>
+                <li>Wir danken <u>dem Lehrer</u> für seine Hilfe.</li>
+                <li>Sie gedenken <u>der Opfer</u> des Unfalls.</li>
+                <li>Er kauft <u>ein neues Buch</u>.</li>
+                <li><u>Des Schülers</u> Fleiss wurde belohnt.</li>
+                <li>Die Lehrerin gibt <u>den Kindern</u> <u>die Hefte</u> zurück.</li>
+            </ol>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <ol class="list-decimal ml-6 space-y-1">
+                    <li>Der Schüler → <strong>Nominativ</strong> (Wer besteht?)</li>
+                    <li>dem Lehrer → <strong>Dativ</strong> (Wem danken wir?)</li>
+                    <li>der Opfer → <strong>Genitiv</strong> (Wessen gedenken sie?)</li>
+                    <li>ein neues Buch → <strong>Akkusativ</strong> (Was kauft er?)</li>
+                    <li>Des Schülers → <strong>Genitiv</strong> (Wessen Fleiss?)</li>
+                    <li>den Kindern → <strong>Dativ</strong> (Wem gibt sie?) / die Hefte → <strong>Akkusativ</strong> (Was gibt sie?)</li>
+                </ol>
+            </div>
+        </details>
+
+        <!-- Übung 4: Satzglieder -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 4: Satzglieder bestimmen <span class="hard-badge">schwer</span></h3>
+            <p class="mb-3">Bestimme in den folgenden Sätzen: Subjekt, Personalform, Akkusativobjekt, Dativobjekt und allfällige Verbzusätze.</p>
+            <ol class="list-decimal ml-6 space-y-2">
+                <li>Die Schülerin hat ihrem Bruder ein Geschenk mitgebracht.</li>
+                <li>Gestern räumte der Hausmeister den Keller auf.</li>
+                <li>Am Nachmittag erzählte die Grossmutter den Enkeln eine spannende Geschichte.</li>
+                <li>Den schweren Koffer trug der starke Mann die Treppe hinauf.</li>
+            </ol>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <ol class="list-decimal ml-6 space-y-3">
+                    <li>
+                        <strong>Subjekt:</strong> Die Schülerin |
+                        <strong>Personalform:</strong> hat |
+                        <strong>Dativobjekt:</strong> ihrem Bruder |
+                        <strong>Akkusativobjekt:</strong> ein Geschenk |
+                        <strong>Partizip II:</strong> mitgebracht (Verbzusatz «mit» + gebracht)
+                    </li>
+                    <li>
+                        <strong>Subjekt:</strong> der Hausmeister |
+                        <strong>Personalform:</strong> räumte |
+                        <strong>Akkusativobjekt:</strong> den Keller |
+                        <strong>Verbzusatz:</strong> auf
+                    </li>
+                    <li>
+                        <strong>Subjekt:</strong> die Grossmutter |
+                        <strong>Personalform:</strong> erzählte |
+                        <strong>Dativobjekt:</strong> den Enkeln |
+                        <strong>Akkusativobjekt:</strong> eine spannende Geschichte
+                    </li>
+                    <li>
+                        <strong>Akkusativobjekt:</strong> Den schweren Koffer |
+                        <strong>Personalform:</strong> trug |
+                        <strong>Subjekt:</strong> der starke Mann |
+                        (Achtung: Hier steht das Objekt am Satzanfang! → Verschiebeprobe nutzen)
+                    </li>
+                </ol>
+            </div>
+        </details>
+
+        <!-- Übung 5: Aktiv / Passiv -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 5: Aktiv oder Passiv? <span class="medium-badge">mittel</span></h3>
+            <p class="mb-3">Bestimme, ob der Satz im Aktiv oder Passiv steht:</p>
+            <ol class="list-decimal ml-6 space-y-1">
+                <li>Die Prüfung wird am Montag geschrieben.</li>
+                <li>Der Lehrer erklärt die Grammatik.</li>
+                <li>Das Fenster wurde vom Sturm zerstört.</li>
+                <li>Die Schüler werden morgen informiert.</li>
+                <li>Sie wird nächstes Jahr studieren.</li>
+            </ol>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <ol class="list-decimal ml-6 space-y-1">
+                    <li><strong>Passiv</strong> (wird geschrieben)</li>
+                    <li><strong>Aktiv</strong> (erklärt)</li>
+                    <li><strong>Passiv</strong> (wurde zerstört)</li>
+                    <li><strong>Passiv</strong> (werden informiert)</li>
+                    <li><strong>Aktiv</strong> – Achtung Falle! «wird studieren» = Futur I (Aktiv), nicht Passiv! Beim Passiv steht «werden» + Partizip II, hier steht «werden» + Infinitiv.</li>
+                </ol>
+            </div>
+        </details>
+
+        <!-- Übung 6: Textverständnis -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 6: Textverständnis <span class="hard-badge">schwer</span></h3>
+            <div class="bg-white p-4 rounded-lg mb-4 italic">
+                <p class="mb-2">Der alte Fischer sass jeden Morgen am Ufer des Sees und warf seine Angel aus. Seit Jahren hatte er keinen einzigen Fisch mehr gefangen, und die Leute im Dorf nannten ihn hinter seinem Rücken den «Träumer». Aber der Fischer lächelte nur, wenn er ihre Blicke bemerkte. «Wer nur auf den Fang schaut», sagte er einmal zu einem neugierigen Jungen, «der verpasst das Beste am Angeln.» Der Junge verstand nicht, was der Alte meinte. Erst viele Jahre später, als er selbst ein alter Mann geworden war, erinnerte er sich an diese Worte und wusste plötzlich, was der Fischer gemeint hatte.</p>
+            </div>
+            <ol class="list-decimal ml-6 space-y-2">
+                <li>Warum nennen die Dorfbewohner den Fischer «Träumer»? (2 Punkte)</li>
+                <li>Wie reagiert der Fischer auf die Blicke der Leute? Was sagt das über seinen Charakter aus? (3 Punkte)</li>
+                <li>Was meint der Fischer mit dem Satz «Wer nur auf den Fang schaut, der verpasst das Beste am Angeln»? Erkläre die übertragene Bedeutung. (3 Punkte)</li>
+                <li>Warum versteht der Junge die Worte erst als alter Mann? (2 Punkte)</li>
+            </ol>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <ol class="list-decimal ml-6 space-y-3">
+                    <li>Die Dorfbewohner nennen ihn «Träumer», weil er <strong>seit Jahren keinen Fisch mehr fängt</strong> und trotzdem <strong>jeden Morgen ans Ufer geht</strong>. Sie halten sein Verhalten für sinnlos/unrealistisch.</li>
+                    <li>Der Fischer <strong>lächelt nur</strong> – er lässt sich nicht verunsichern. Das zeigt, dass er <strong>gelassen und selbstsicher</strong> ist. Er definiert seinen Wert nicht über die Meinung anderer. Er hat <strong>innere Ruhe und Zufriedenheit</strong>.</li>
+                    <li>Übertragen bedeutet der Satz: <strong>Es geht im Leben nicht nur um das Ergebnis</strong> (den Fang), sondern um den <strong>Weg, die Erfahrung, die Ruhe, den Moment</strong> selbst. Wer nur auf Erfolg oder materielle Ergebnisse fixiert ist, verpasst die wirklich wertvollen Dinge – wie Zufriedenheit, Naturerleben und inneren Frieden.</li>
+                    <li>Als Junge fehlte ihm die <strong>Lebenserfahrung</strong>, um die Weisheit des Fischers zu verstehen. Erst als alter Mann hat er selbst genug <strong>erlebt und reflektiert</strong>, um zu erkennen, dass es im Leben nicht immer um das messbare Resultat geht, sondern um den Prozess und die Erfüllung.</li>
+                </ol>
+            </div>
+        </details>
+
+        <!-- Übung 7: Wortschatz -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 7: Wortschatz & Ausdruck</h3>
+            <p class="mb-3">a) Finde für jedes Wort einen passenden Oberbegriff:</p>
+            <ol class="list-decimal ml-6 space-y-1">
+                <li>Rose, Tulpe, Lilie → _____</li>
+                <li>Geige, Trompete, Klavier → _____</li>
+                <li>Zürich, Bern, Basel → _____</li>
+            </ol>
+            <p class="mt-3 mb-3">b) Bilde je drei Wörter aus der Wortfamilie:</p>
+            <ol class="list-decimal ml-6 space-y-1">
+                <li>Stamm «-lern-»:</li>
+                <li>Stamm «-sprech-/-sprach-/-spruch-»:</li>
+            </ol>
+            <p class="mt-3 mb-3">c) Erkläre die Bedeutung der Redewendungen:</p>
+            <ol class="list-decimal ml-6 space-y-1">
+                <li>«jemandem den Rücken stärken»</li>
+                <li>«auf der Leitung stehen»</li>
+                <li>«jemanden übers Ohr hauen»</li>
+            </ol>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <p class="font-bold">a)</p>
+                <ol class="list-decimal ml-6">
+                    <li>Blumen (oder: Pflanzen)</li>
+                    <li>Musikinstrumente</li>
+                    <li>Städte (oder: Schweizer Städte)</li>
+                </ol>
+                <p class="font-bold mt-3">b)</p>
+                <ol class="list-decimal ml-6">
+                    <li>lernen, Lerner, Lehrling, gelehrt, verlernen, Lernstoff</li>
+                    <li>sprechen, Sprache, Ausspruch, besprechen, Widerspruch, Versprechen, sprachlos</li>
+                </ol>
+                <p class="font-bold mt-3">c)</p>
+                <ol class="list-decimal ml-6">
+                    <li>jemanden unterstützen, ermutigen</li>
+                    <li>etwas nicht verstehen, begriffsstutzig sein</li>
+                    <li>jemanden betrügen, täuschen</li>
+                </ol>
+            </div>
+        </details>
+
+        <!-- Übung 8: Satzzeichen -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 8: Satzzeichen setzen <span class="hard-badge">schwer</span></h3>
+            <p class="mb-3">Setze die fehlenden Satzzeichen korrekt ein:</p>
+            <ol class="list-decimal ml-6 space-y-2">
+                <li>Der Lehrer fragte Habt ihr die Aufgaben gelöst</li>
+                <li>Obwohl es regnete gingen wir spazieren und genossen die frische Luft</li>
+                <li>Im Rucksack befanden sich Bücher Hefte Stifte und ein Taschenrechner</li>
+                <li>Der Schüler rief Ich habe die Lösung gefunden</li>
+                <li>Maria die beste Schülerin der Klasse hat die Prüfung mit Bravour bestanden</li>
+            </ol>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <ol class="list-decimal ml-6 space-y-2">
+                    <li>Der Lehrer fragte<strong>:</strong> <strong>«</strong>Habt ihr die Aufgaben gelöst<strong>?»</strong></li>
+                    <li>Obwohl es regnete<strong>,</strong> gingen wir spazieren und genossen die frische Luft<strong>.</strong></li>
+                    <li>Im Rucksack befanden sich Bücher<strong>,</strong> Hefte<strong>,</strong> Stifte und ein Taschenrechner<strong>.</strong></li>
+                    <li>Der Schüler rief<strong>: «</strong>Ich habe die Lösung gefunden<strong>!»</strong></li>
+                    <li>Maria<strong>,</strong> die beste Schülerin der Klasse<strong>,</strong> hat die Prüfung mit Bravour bestanden<strong>.</strong></li>
+                </ol>
+            </div>
+        </details>
+    </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- ==================== MATHEMATIK ============================= -->
+<!-- ============================================================ -->
+<section id="mathematik" class="mb-20">
+    <div class="divider divider-info text-3xl font-bold">📐 MATHEMATIK</div>
+    <p class="mb-6">Die Mathematikprüfung dauert <strong>90 Minuten</strong> und macht <strong>50% der Prüfungsnote</strong> aus. Erlaubte Hilfsmittel: <strong>zugelassener Taschenrechner</strong> und <strong>Konstruktionswerkzeug</strong> (Zirkel, Geodreieck, Massstab).</p>
+
+    <!-- ARITHMETIK -->
+    <div id="m-arithmetik" class="mb-12">
+        <h2 class="text-2xl font-bold mb-4 text-info">1. Arithmetik (Zahl)</h2>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Zahlbereiche</h3>
+            <ul class="list-disc ml-6 space-y-1">
+                <li><strong>Natürliche Zahlen ℕ:</strong> 0, 1, 2, 3, 4, …</li>
+                <li><strong>Ganze Zahlen ℤ:</strong> …, −3, −2, −1, 0, 1, 2, 3, …</li>
+                <li><strong>Rationale Zahlen ℚ:</strong> Alle Bruchzahlen, z.B. ½, −¾, 0.333…</li>
+            </ul>
+        </div>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Rechenregeln</h3>
+            <ul class="list-disc ml-6 space-y-2">
+                <li><strong>Punkt vor Strich:</strong> Multiplikation und Division vor Addition und Subtraktion</li>
+                <li><strong>Klammern zuerst:</strong> Innere Klammern vor äusseren</li>
+                <li><strong>Vorzeichenregeln:</strong>
+                    <ul class="list-disc ml-6">
+                        <li>(+) · (+) = (+) &nbsp;&nbsp; (−) · (−) = (+)</li>
+                        <li>(+) · (−) = (−) &nbsp;&nbsp; (−) · (+) = (−)</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Primfaktorzerlegung, ggT und kgV</h3>
+            <div class="bg-white p-3 rounded-lg mb-3">
+                <p><strong>Primfaktorzerlegung:</strong> Jede natürliche Zahl >1 lässt sich als Produkt von Primzahlen schreiben.</p>
+                <p class="mt-1">Beispiel: 60 = 2 · 2 · 3 · 5 = 2² · 3 · 5</p>
+            </div>
+            <div class="bg-white p-3 rounded-lg mb-3">
+                <p><strong>ggT (grösster gemeinsamer Teiler):</strong> Grösste Zahl, die beide Zahlen teilt.</p>
+                <p>Methode: Gemeinsame Primfaktoren mit kleinstem Exponenten multiplizieren.</p>
+                <p class="mt-1">Beispiel: ggT(60, 48) → 60 = 2²·3·5 und 48 = 2⁴·3 → ggT = 2²·3 = <strong>12</strong></p>
+            </div>
+            <div class="bg-white p-3 rounded-lg">
+                <p><strong>kgV (kleinstes gemeinsames Vielfaches):</strong> Kleinste Zahl, die von beiden Zahlen geteilt wird.</p>
+                <p>Methode: Alle Primfaktoren mit grösstem Exponenten multiplizieren.</p>
+                <p class="mt-1">Beispiel: kgV(60, 48) → 2⁴·3·5 = <strong>240</strong></p>
+            </div>
+        </div>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Potenzen und Quadratwurzeln</h3>
+            <div class="formula-box">aⁿ = a · a · a · … · a (n Faktoren)</div>
+            <div class="bg-white p-3 rounded-lg mt-3 mb-3">
+                <p><strong>Beispiele:</strong> 2⁵ = 32 &nbsp;|&nbsp; 3⁴ = 81 &nbsp;|&nbsp; 10³ = 1000</p>
+                <p><strong>Zehnerpotenzen:</strong> 4'500'000 = 4.5 · 10⁶</p>
+            </div>
+            <div class="formula-box">√a = b bedeutet: b² = a &nbsp;&nbsp;(b ≥ 0)</div>
+            <div class="bg-white p-3 rounded-lg mt-3">
+                <p><strong>Beispiele:</strong> √49 = 7 &nbsp;|&nbsp; √144 = 12 &nbsp;|&nbsp; √2 ≈ 1.414</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ALGEBRA -->
+    <div id="m-algebra" class="mb-12">
+        <h2 class="text-2xl font-bold mb-4 text-info">2. Algebra (Variable)</h2>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Terme</h3>
+            <p class="mb-2">Ein <strong>Term</strong> ist ein mathematischer Ausdruck mit Zahlen, Variablen und Rechenzeichen.</p>
+            <div class="bg-white p-3 rounded-lg mb-3">
+                <p><strong>Beispiele:</strong> 3x + 5 &nbsp;|&nbsp; 2a² − 4b &nbsp;|&nbsp; (x + 3)(x − 2)</p>
+            </div>
+
+            <h4 class="font-bold mb-2">Termumformungen</h4>
+            <ul class="list-disc ml-6 space-y-1">
+                <li><strong>Zusammenfassen:</strong> 3x + 5x = 8x &nbsp;|&nbsp; 7a − 3a + 2a = 6a</li>
+                <li><strong>Ausmultiplizieren:</strong> 3(2x + 4) = 6x + 12</li>
+                <li><strong>Faktorisieren (Ausklammern):</strong> 6x + 12 = 3(2x + 4)</li>
+            </ul>
+        </div>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Bruchterme</h3>
+            <div class="bg-white p-3 rounded-lg mb-3">
+                <p><strong>Erweitern:</strong> a/b = (a·c)/(b·c)</p>
+                <p><strong>Kürzen:</strong> (a·c)/(b·c) = a/b</p>
+                <p><strong>Addition:</strong> a/b + c/d = (a·d + c·b) / (b·d)</p>
+                <p><strong>Multiplikation:</strong> (a/b) · (c/d) = (a·c) / (b·d)</p>
+                <p><strong>Division:</strong> (a/b) ÷ (c/d) = (a/b) · (d/c) = (a·d) / (b·c)</p>
+            </div>
+        </div>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Lineare Gleichungen</h3>
+            <p class="mb-2">Eine Gleichung mit einer Unbekannten (x) lösen:</p>
+            <div class="bg-white p-3 rounded-lg mb-3">
+                <p><strong>Beispiel:</strong> 3x + 7 = 22</p>
+                <p>3x = 22 − 7</p>
+                <p>3x = 15</p>
+                <p>x = 5</p>
+            </div>
+            <div class="bg-white p-3 rounded-lg">
+                <p><strong>Schwierigeres Beispiel:</strong> 2(3x − 4) + 5 = 4x + 9</p>
+                <p>6x − 8 + 5 = 4x + 9</p>
+                <p>6x − 3 = 4x + 9</p>
+                <p>2x = 12</p>
+                <p>x = 6</p>
+            </div>
+        </div>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Formeln umstellen</h3>
+            <div class="bg-white p-3 rounded-lg">
+                <p><strong>Beispiel:</strong> A = l · b &nbsp; → nach b auflösen: &nbsp; b = A / l</p>
+                <p><strong>Beispiel:</strong> P = 2(l + b) &nbsp; → nach l auflösen: &nbsp; P/2 = l + b &nbsp; → l = P/2 − b</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- STATISTIK -->
+    <div id="m-statistik" class="mb-12">
+        <h2 class="text-2xl font-bold mb-4 text-info">3. Statistik und Wahrscheinlichkeit</h2>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Diagramme</h3>
+            <ul class="list-disc ml-6 space-y-1">
+                <li><strong>Säulendiagramm:</strong> Vergleich von Kategorien (z.B. Stimmen pro Partei)</li>
+                <li><strong>Liniendiagramm:</strong> Entwicklung über die Zeit (z.B. Temperaturverlauf)</li>
+                <li><strong>Kreisdiagramm:</strong> Anteile am Ganzen (z.B. Budgetverteilung)</li>
+            </ul>
+        </div>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Arithmetisches Mittel (Durchschnitt)</h3>
+            <div class="formula-box">Durchschnitt = Summe aller Werte / Anzahl der Werte</div>
+            <div class="bg-white p-3 rounded-lg mt-3">
+                <p><strong>Beispiel:</strong> Noten: 5, 4, 6, 4.5, 5.5 → Durchschnitt = (5 + 4 + 6 + 4.5 + 5.5) / 5 = 25/5 = <strong>5.0</strong></p>
+            </div>
+        </div>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Wahrscheinlichkeit</h3>
+            <div class="formula-box">P(Ereignis) = Anzahl günstige Ergebnisse / Anzahl mögliche Ergebnisse</div>
+            <div class="bg-white p-3 rounded-lg mt-3 mb-3">
+                <p><strong>Absolute Häufigkeit:</strong> Wie oft etwas vorkommt (z.B. 15 Mal Kopf bei 50 Würfen)</p>
+                <p><strong>Relative Häufigkeit:</strong> Absolute Häufigkeit / Gesamtzahl (z.B. 15/50 = 0.3 = 30%)</p>
+            </div>
+
+            <h4 class="font-bold mb-2">Einstufige Zufallsexperimente</h4>
+            <div class="bg-white p-3 rounded-lg mb-3">
+                <p><strong>Beispiel:</strong> Ein Würfel wird einmal geworfen. P(6) = 1/6</p>
+                <p>P(gerade Zahl) = 3/6 = 1/2</p>
+            </div>
+
+            <h4 class="font-bold mb-2">Zweistufige Zufallsexperimente (ZAP2!)</h4>
+            <div class="bg-white p-3 rounded-lg">
+                <p><strong>Beispiel:</strong> Zwei Münzen werden geworfen.</p>
+                <p>Mögliche Ergebnisse: {KK, KZ, ZK, ZZ} → 4 Möglichkeiten</p>
+                <p>P(zwei Mal Kopf) = 1/4</p>
+                <p>P(genau ein Mal Kopf) = 2/4 = 1/2</p>
+                <p class="mt-2"><strong>Multiplikationsregel:</strong> P(A und B) = P(A) · P(B) (bei unabhängigen Ereignissen)</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- GRÖSSEN -->
+    <div id="m-groessen" class="mb-12">
+        <h2 class="text-2xl font-bold mb-4 text-info">4. Grössen und Masse</h2>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Einheitenumwandlung</h3>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="bg-white p-3 rounded-lg">
+                    <h5 class="font-bold">Längen</h5>
+                    <p>1 km = 1'000 m &nbsp;|&nbsp; 1 m = 100 cm &nbsp;|&nbsp; 1 cm = 10 mm</p>
+                </div>
+                <div class="bg-white p-3 rounded-lg">
+                    <h5 class="font-bold">Flächen</h5>
+                    <p>1 km² = 1'000'000 m² &nbsp;|&nbsp; 1 m² = 10'000 cm²</p>
+                    <p>1 ha = 10'000 m² &nbsp;|&nbsp; 1 a = 100 m²</p>
+                </div>
+                <div class="bg-white p-3 rounded-lg">
+                    <h5 class="font-bold">Volumen</h5>
+                    <p>1 m³ = 1'000 dm³ = 1'000 l</p>
+                    <p>1 dm³ = 1 l = 1'000 cm³ = 1'000 ml</p>
+                    <p>1 cm³ = 1 ml</p>
+                </div>
+                <div class="bg-white p-3 rounded-lg">
+                    <h5 class="font-bold">Gewicht / Zeit</h5>
+                    <p>1 t = 1'000 kg &nbsp;|&nbsp; 1 kg = 1'000 g</p>
+                    <p>1 h = 60 min &nbsp;|&nbsp; 1 min = 60 s</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Prozentrechnen</h3>
+            <div class="formula-box">Prozentwert = Grundwert × Prozentsatz / 100</div>
+            <div class="bg-white p-3 rounded-lg mt-3">
+                <p><strong>Beispiel:</strong> 20% von 350 = 350 × 20/100 = <strong>70</strong></p>
+                <p><strong>Prozentsatz finden:</strong> 42 von 168 → 42/168 × 100 = <strong>25%</strong></p>
+                <p><strong>Grundwert finden:</strong> 15% ergeben 36 → Grundwert = 36/15 × 100 = <strong>240</strong></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- FUNKTIONEN -->
+    <div id="m-funktionen" class="mb-12">
+        <h2 class="text-2xl font-bold mb-4 text-info">5. Funktionale Zusammenhänge</h2>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Proportionalität</h3>
+            <div class="bg-white p-3 rounded-lg mb-3">
+                <p><strong>Direkte Proportionalität:</strong> Wenn x doppelt so gross wird, wird y auch doppelt so gross.</p>
+                <p>y = k · x (k = Proportionalitätskonstante)</p>
+                <p class="mt-1"><strong>Beispiel:</strong> 3 kg Äpfel kosten 9 CHF → k = 3 CHF/kg → 5 kg kosten 15 CHF</p>
+            </div>
+            <div class="bg-white p-3 rounded-lg">
+                <p><strong>Umgekehrte Proportionalität:</strong> Wenn x doppelt so gross wird, wird y halb so gross.</p>
+                <p>y = k / x (k = Konstante)</p>
+                <p class="mt-1"><strong>Beispiel:</strong> 6 Arbeiter brauchen 4 Stunden → 12 Arbeiter brauchen 2 Stunden</p>
+            </div>
+        </div>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Weg-Zeit-Graphen & Füllgraphen</h3>
+            <ul class="list-disc ml-6 space-y-2">
+                <li><strong>Weg-Zeit-Graph:</strong> x-Achse = Zeit, y-Achse = Weg/Strecke. Steile Linie = schnell, flache Linie = langsam, waagerecht = Stillstand.</li>
+                <li><strong>Füllgraph:</strong> Zeigt, wie ein Gefäss gefüllt wird. Enge Stelle = Höhe steigt schnell. Breite Stelle = Höhe steigt langsam.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ABBILDUNGEN -->
+    <div id="m-abbildungen" class="mb-12">
+        <h2 class="text-2xl font-bold mb-4 text-info">6. Abbildungen und Symmetrien</h2>
+
+        <div class="theory-highlight">
+            <div class="grid md:grid-cols-3 gap-4">
+                <div class="bg-white p-3 rounded-lg">
+                    <h4 class="font-bold text-center mb-2">Achsensymmetrie</h4>
+                    <p class="text-sm">Spiegelung an einer Achse. Jeder Punkt hat gleichen Abstand zur Spiegelachse. Die Verbindungslinie steht senkrecht auf der Achse.</p>
+                </div>
+                <div class="bg-white p-3 rounded-lg">
+                    <h4 class="font-bold text-center mb-2">Punktsymmetrie</h4>
+                    <p class="text-sm">Spiegelung an einem Punkt (Zentrum). Jeder Punkt wird durch das Zentrum auf die andere Seite gespiegelt (gleicher Abstand). = Drehung um 180°.</p>
+                </div>
+                <div class="bg-white p-3 rounded-lg">
+                    <h4 class="font-bold text-center mb-2">Drehsymmetrie</h4>
+                    <p class="text-sm">Eine Figur sieht nach einer Drehung um weniger als 360° wieder gleich aus. Bsp: Gleichseitiges Dreieck bei 120°, Quadrat bei 90°.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- GEOMETRIE EBENE -->
+    <div id="m-ebene" class="mb-12">
+        <h2 class="text-2xl font-bold mb-4 text-info">7. Geometrie in der Ebene</h2>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Spezielle Dreiecke und Vierecke</h3>
+            <table class="grammar-table mb-4">
+                <thead><tr><th>Figur</th><th>Eigenschaften</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Gleichschenkliges Dreieck</strong></td><td>2 gleich lange Seiten, 2 gleiche Basiswinkel</td></tr>
+                    <tr><td><strong>Gleichseitiges Dreieck</strong></td><td>3 gleich lange Seiten, alle Winkel = 60°</td></tr>
+                    <tr><td><strong>Quadrat</strong></td><td>4 gleiche Seiten, 4 rechte Winkel, Diagonalen gleich lang und senkrecht</td></tr>
+                    <tr><td><strong>Rechteck</strong></td><td>Gegenüberliegende Seiten gleich, 4 rechte Winkel, Diagonalen gleich lang</td></tr>
+                    <tr><td><strong>Rhombus (Raute)</strong></td><td>4 gleiche Seiten, Diagonalen senkrecht, nicht zwingend rechtwinklig</td></tr>
+                    <tr><td><strong>Parallelogramm</strong></td><td>Gegenüberliegende Seiten parallel und gleich lang</td></tr>
+                    <tr><td><strong>Drachenviereck</strong></td><td>2 Paare benachbarter gleich langer Seiten, eine Diagonale ist Symmetrieachse</td></tr>
+                    <tr><td><strong>Trapez</strong></td><td>Genau ein Paar paralleler Seiten</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Winkelsumme</h3>
+            <div class="formula-box">Winkelsumme im Dreieck = 180° &nbsp;&nbsp;|&nbsp;&nbsp; Winkelsumme im Viereck = 360°</div>
+        </div>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Satz von Pythagoras</h3>
+            <div class="formula-box">a² + b² = c² &nbsp;&nbsp; (c = Hypotenuse, die längste Seite gegenüber dem rechten Winkel)</div>
+            <div class="bg-white p-3 rounded-lg mt-3">
+                <p><strong>Beispiel:</strong> a = 3, b = 4 → c² = 9 + 16 = 25 → c = <strong>5</strong></p>
+                <p><strong>Kathete berechnen:</strong> c = 13, a = 5 → b² = 169 − 25 = 144 → b = <strong>12</strong></p>
+            </div>
+        </div>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Satz von Thales</h3>
+            <div class="bg-white p-3 rounded-lg">
+                <p>Jeder Winkel im Halbkreis (mit dem Durchmesser als eine Seite) ist ein <strong>rechter Winkel (90°)</strong>.</p>
+                <p class="mt-1">Wenn AB ein Durchmesser eines Kreises ist und C ein Punkt auf dem Kreis (C ≠ A, C ≠ B), dann ist der Winkel ACB = 90°.</p>
+            </div>
+        </div>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Umfang und Flächeninhalt</h3>
+            <table class="grammar-table">
+                <thead><tr><th>Figur</th><th>Umfang</th><th>Fläche</th></tr></thead>
+                <tbody>
+                    <tr><td>Rechteck</td><td>U = 2(l + b)</td><td>A = l · b</td></tr>
+                    <tr><td>Quadrat</td><td>U = 4a</td><td>A = a²</td></tr>
+                    <tr><td>Dreieck</td><td>U = a + b + c</td><td>A = (g · h) / 2</td></tr>
+                    <tr><td>Parallelogramm</td><td>U = 2(a + b)</td><td>A = g · h</td></tr>
+                    <tr><td>Trapez</td><td>U = a + b + c + d</td><td>A = (a + c) · h / 2</td></tr>
+                    <tr><td>Rhombus</td><td>U = 4a</td><td>A = (d₁ · d₂) / 2</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Spezielle Linien im Dreieck</h3>
+            <table class="grammar-table">
+                <thead><tr><th>Linie</th><th>Definition</th><th>Schnittpunkt</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Mittelsenkrechte</strong></td><td>Steht senkrecht auf einer Seite und geht durch deren Mitte</td><td>Umkreismittelpunkt (alle 3 schneiden sich dort)</td></tr>
+                    <tr><td><strong>Winkelhalbierende</strong></td><td>Teilt einen Winkel in zwei gleich grosse Teile</td><td>Inkreismittelpunkt</td></tr>
+                    <tr><td><strong>Höhe</strong></td><td>Senkrechte von einer Ecke auf die gegenüberliegende Seite</td><td>Höhenschnittpunkt</td></tr>
+                    <tr><td><strong>Schwerlinie (Median)</strong></td><td>Von einer Ecke zum Mittelpunkt der gegenüberliegenden Seite</td><td>Schwerpunkt (teilt Schwerlinie 2:1)</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Konstruktionen (ZAP2-relevant)</h3>
+            <ul class="list-disc ml-6 space-y-1">
+                <li>Dreiecke und Vierecke konstruieren mit Zirkel und Geodreieck</li>
+                <li>Mittelsenkrechte und Winkelhalbierende konstruieren</li>
+                <li>In- und Umkreis eines Dreiecks konstruieren</li>
+                <li>Abstandsaufgaben (z.B. «Finde alle Punkte mit Abstand 3 cm zu einer Geraden»)</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- GEOMETRIE RAUM -->
+    <div id="m-raum" class="mb-12">
+        <h2 class="text-2xl font-bold mb-4 text-info">8. Geometrie im Raum</h2>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Körper (ZAP2)</h3>
+            <p class="mb-2">Relevant: <strong>Würfel, Quader, Pyramide, gerades Prisma</strong> und zusammengesetzte Körper.</p>
+            <table class="grammar-table">
+                <thead><tr><th>Körper</th><th>Volumen</th><th>Oberfläche</th></tr></thead>
+                <tbody>
+                    <tr><td>Würfel (a)</td><td>V = a³</td><td>O = 6a²</td></tr>
+                    <tr><td>Quader (l,b,h)</td><td>V = l · b · h</td><td>O = 2(lb + bh + lh)</td></tr>
+                    <tr><td>Prisma</td><td>V = Grundfläche · h</td><td>O = 2 · Grundfläche + Mantelfläche</td></tr>
+                    <tr><td>Pyramide</td><td>V = ⅓ · Grundfläche · h</td><td>O = Grundfläche + Mantelfläche</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="theory-highlight">
+            <h3 class="font-bold text-lg mb-3">📌 Weitere Kompetenzen</h3>
+            <ul class="list-disc ml-6 space-y-1">
+                <li><strong>Netze:</strong> Körper aufklappen → flaches Netz erkennen und zuordnen</li>
+                <li><strong>Ansichten:</strong> Rechts-, Ober- und Vorderansicht von Körpern skizzieren</li>
+                <li><strong>Rekonstruktion:</strong> Aus drei Ansichten den Körper erkennen</li>
+                <li><strong>Würfelkörper:</strong> Auf Punktepapier und Häuschenpapier zeichnen</li>
+                <li><strong>Bewegungen:</strong> Kippen, Drehen, Rollen von Würfelkörpern und Prismen beschreiben</li>
+                <li><strong>Schnittfiguren:</strong> Wenn ein Körper geschnitten wird, entsteht eine ebene Figur – ebene Geometrie anwenden!</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- MATHE ÜBUNGEN -->
+    <div id="m-uebungen" class="mb-12">
+        <h2 class="text-2xl font-bold mb-6 text-info">✏️ Übungsaufgaben Mathematik</h2>
+
+        <!-- Übung 1: Grundoperationen -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 1: Grundoperationen & Rechenregeln</h3>
+            <p class="mb-3">Berechne ohne Taschenrechner:</p>
+            <ol class="list-alpha ml-6 space-y-1" style="list-style-type: lower-alpha;">
+                <li>−5 + 3 · (−4) − 2 =</li>
+                <li>(−3)² + 2 · (−5) =</li>
+                <li>48 ÷ (−6) − (−2)³ =</li>
+                <li>√(81) + √(25) − √(16) =</li>
+                <li>4 · 10³ + 3 · 10² + 5 · 10⁰ =</li>
+            </ol>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <ol style="list-style-type: lower-alpha;" class="ml-6 space-y-2">
+                    <li>−5 + 3 · (−4) − 2 = −5 + (−12) − 2 = −5 − 12 − 2 = <strong>−19</strong></li>
+                    <li>(−3)² + 2 · (−5) = 9 + (−10) = 9 − 10 = <strong>−1</strong></li>
+                    <li>48 ÷ (−6) − (−2)³ = −8 − (−8) = −8 + 8 = <strong>0</strong></li>
+                    <li>√81 + √25 − √16 = 9 + 5 − 4 = <strong>10</strong></li>
+                    <li>4'000 + 300 + 5 = <strong>4'305</strong></li>
+                </ol>
+            </div>
+        </details>
+
+        <!-- Übung 2: ggT/kgV -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 2: Primfaktorzerlegung, ggT und kgV</h3>
+            <ol class="list-alpha ml-6 space-y-2" style="list-style-type: lower-alpha;">
+                <li>Zerlege in Primfaktoren: 180 und 126</li>
+                <li>Bestimme ggT(180, 126)</li>
+                <li>Bestimme kgV(180, 126)</li>
+                <li>Kürze den Bruch 180/126 so weit wie möglich.</li>
+            </ol>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <ol style="list-style-type: lower-alpha;" class="ml-6 space-y-2">
+                    <li>180 = 2² · 3² · 5 &nbsp;&nbsp;|&nbsp;&nbsp; 126 = 2 · 3² · 7</li>
+                    <li>ggT(180, 126) = 2¹ · 3² = 2 · 9 = <strong>18</strong></li>
+                    <li>kgV(180, 126) = 2² · 3² · 5 · 7 = 4 · 9 · 5 · 7 = <strong>1'260</strong></li>
+                    <li>180/126 = (180÷18)/(126÷18) = <strong>10/7</strong></li>
+                </ol>
+            </div>
+        </details>
+
+        <!-- Übung 3: Terme und Gleichungen -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 3: Terme und Gleichungen <span class="medium-badge">mittel</span></h3>
+            <p class="mb-2">a) Vereinfache die Terme:</p>
+            <ol class="ml-6 space-y-1" style="list-style-type: decimal;">
+                <li>5x + 3y − 2x + 7y</li>
+                <li>3(2a − 4) + 2(3a + 1)</li>
+                <li>−4(x − 3) − 2(5 − x)</li>
+            </ol>
+            <p class="mt-3 mb-2">b) Löse die Gleichungen:</p>
+            <ol class="ml-6 space-y-1" start="4" style="list-style-type: decimal;">
+                <li>5x − 3 = 2x + 12</li>
+                <li>3(x + 4) = 2(x − 1) + 25</li>
+                <li>x/4 + 3 = x/2 − 1</li>
+            </ol>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <p class="font-bold">a) Terme vereinfachen:</p>
+                <ol class="ml-6 space-y-2" style="list-style-type: decimal;">
+                    <li>5x − 2x + 3y + 7y = <strong>3x + 10y</strong></li>
+                    <li>6a − 12 + 6a + 2 = <strong>12a − 10</strong></li>
+                    <li>−4x + 12 − 10 + 2x = <strong>−2x + 2</strong></li>
+                </ol>
+                <p class="font-bold mt-3">b) Gleichungen lösen:</p>
+                <ol class="ml-6 space-y-2" start="4" style="list-style-type: decimal;">
+                    <li>5x − 2x = 12 + 3 → 3x = 15 → <strong>x = 5</strong></li>
+                    <li>3x + 12 = 2x − 2 + 25 → 3x + 12 = 2x + 23 → x = 11 → <strong>x = 11</strong></li>
+                    <li>Mal 4: x + 12 = 2x − 4 → 12 + 4 = 2x − x → <strong>x = 16</strong></li>
+                </ol>
+            </div>
+        </details>
+
+        <!-- Übung 4: Prozentrechnen -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 4: Prozentrechnen & Sachaufgaben</h3>
+            <ol class="list-alpha ml-6 space-y-2" style="list-style-type: lower-alpha;">
+                <li>Ein Pullover kostet CHF 120. Er wird um 25% reduziert. Wie viel kostet er jetzt?</li>
+                <li>In einer Klasse mit 28 Schülern sind 7 krank. Wie viel Prozent sind krank?</li>
+                <li>Nach einem Rabatt von 30% kostet ein Fahrrad noch CHF 490. Wie hoch war der ursprüngliche Preis?</li>
+                <li>Ein Betrag von CHF 5'000 wird zu 2.5% jährlich angelegt. Wie viel Zins erhält man nach einem Jahr?</li>
+            </ol>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <ol style="list-style-type: lower-alpha;" class="ml-6 space-y-2">
+                    <li>Rabatt: 120 × 25/100 = 30. Neuer Preis: 120 − 30 = <strong>CHF 90</strong></li>
+                    <li>7/28 × 100 = <strong>25%</strong></li>
+                    <li>490 entspricht 70% (= 100% − 30%). Grundwert = 490/70 × 100 = <strong>CHF 700</strong></li>
+                    <li>Zins = 5'000 × 2.5/100 = <strong>CHF 125</strong></li>
+                </ol>
+            </div>
+        </details>
+
+        <!-- Übung 5: Pythagoras -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 5: Satz von Pythagoras <span class="medium-badge">mittel</span></h3>
+            <ol class="list-alpha ml-6 space-y-2" style="list-style-type: lower-alpha;">
+                <li>Ein rechtwinkliges Dreieck hat die Katheten a = 6 cm und b = 8 cm. Berechne die Hypotenuse c.</li>
+                <li>Die Hypotenuse c = 15 cm und eine Kathete a = 9 cm. Berechne b.</li>
+                <li>Ein Quadrat hat eine Seitenlänge von 5 cm. Berechne die Diagonale d.</li>
+                <li>Eine Leiter (5 m) lehnt an einer Hauswand. Der Fuss der Leiter ist 1.5 m von der Wand entfernt. Wie hoch reicht die Leiter?</li>
+            </ol>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <ol style="list-style-type: lower-alpha;" class="ml-6 space-y-2">
+                    <li>c² = 6² + 8² = 36 + 64 = 100 → c = √100 = <strong>10 cm</strong></li>
+                    <li>b² = 15² − 9² = 225 − 81 = 144 → b = √144 = <strong>12 cm</strong></li>
+                    <li>d² = 5² + 5² = 25 + 25 = 50 → d = √50 = 5√2 ≈ <strong>7.07 cm</strong></li>
+                    <li>h² = 5² − 1.5² = 25 − 2.25 = 22.75 → h = √22.75 ≈ <strong>4.77 m</strong></li>
+                </ol>
+            </div>
+        </details>
+
+        <!-- Übung 6: Flächen und Umfang -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 6: Flächen und Umfang <span class="hard-badge">schwer</span></h3>
+            <ol class="list-alpha ml-6 space-y-2" style="list-style-type: lower-alpha;">
+                <li>Ein Trapez hat die parallelen Seiten a = 12 cm und c = 8 cm und die Höhe h = 5 cm. Berechne den Flächeninhalt.</li>
+                <li>Ein gleichschenkliges Dreieck hat eine Basis von 10 cm und Schenkel von je 13 cm. Berechne die Höhe und den Flächeninhalt.</li>
+                <li>Eine zusammengesetzte Figur besteht aus einem Rechteck (8 cm × 5 cm) und einem gleichseitigen Dreieck, das auf der oberen Seite (8 cm) des Rechtecks sitzt. Berechne die Gesamtfläche der Figur.</li>
+            </ol>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <ol style="list-style-type: lower-alpha;" class="ml-6 space-y-3">
+                    <li>A = (a + c) · h / 2 = (12 + 8) · 5 / 2 = 20 · 5 / 2 = <strong>50 cm²</strong></li>
+                    <li>
+                        Die Höhe teilt die Basis in zwei Hälften von je 5 cm.<br>
+                        h² = 13² − 5² = 169 − 25 = 144 → h = 12 cm<br>
+                        A = (10 · 12) / 2 = <strong>60 cm²</strong>
+                    </li>
+                    <li>
+                        Rechteck: A₁ = 8 · 5 = 40 cm²<br>
+                        Gleichseitiges Dreieck (Seite 8 cm): h = (8 · √3) / 2 = 4√3 ≈ 6.93 cm<br>
+                        A₂ = (8 · 4√3) / 2 = 16√3 ≈ 27.71 cm²<br>
+                        Gesamt: A = 40 + 16√3 ≈ <strong>67.71 cm²</strong>
+                    </li>
+                </ol>
+            </div>
+        </details>
+
+        <!-- Übung 7: Volumen / Oberfläche -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 7: Volumen und Oberfläche <span class="hard-badge">schwer</span></h3>
+            <ol class="list-alpha ml-6 space-y-2" style="list-style-type: lower-alpha;">
+                <li>Ein gerades Prisma hat als Grundfläche ein rechtwinkliges Dreieck mit den Katheten 3 cm und 4 cm. Die Höhe des Prismas ist 10 cm. Berechne Volumen und Oberfläche.</li>
+                <li>Eine quadratische Pyramide hat eine Grundkante von 6 cm und eine Höhe von 4 cm. Berechne das Volumen.</li>
+                <li>Ein Quader hat die Masse 8 cm × 5 cm × 3 cm. Er wird diagonal durch zwei gegenüberliegende Kanten geschnitten. Berechne die Fläche der Schnittfigur (Rechteck).</li>
+            </ol>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <ol style="list-style-type: lower-alpha;" class="ml-6 space-y-3">
+                    <li>
+                        Grundfläche = (3 · 4) / 2 = 6 cm²<br>
+                        Hypotenuse = √(9 + 16) = 5 cm<br>
+                        V = 6 · 10 = <strong>60 cm³</strong><br>
+                        Mantelfläche = (3 + 4 + 5) · 10 = 120 cm²<br>
+                        O = 2 · 6 + 120 = <strong>132 cm²</strong>
+                    </li>
+                    <li>
+                        Grundfläche = 6² = 36 cm²<br>
+                        V = ⅓ · 36 · 4 = <strong>48 cm³</strong>
+                    </li>
+                    <li>
+                        Die Schnittfläche ist ein Rechteck. Eine Seite ist die Höhe des Quaders = 3 cm. Die andere Seite ist die Diagonale der Grundfläche: d = √(8² + 5²) = √(64 + 25) = √89 ≈ 9.43 cm<br>
+                        A = 3 · √89 ≈ <strong>28.3 cm²</strong>
+                    </li>
+                </ol>
+            </div>
+        </details>
+
+        <!-- Übung 8: Wahrscheinlichkeit -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 8: Wahrscheinlichkeit <span class="medium-badge">mittel</span></h3>
+            <ol class="list-alpha ml-6 space-y-2" style="list-style-type: lower-alpha;">
+                <li>In einer Urne sind 5 rote, 3 blaue und 2 grüne Kugeln. Eine Kugel wird zufällig gezogen. Wie gross ist die Wahrscheinlichkeit, eine blaue Kugel zu ziehen?</li>
+                <li>Ein Glücksrad hat 8 gleich grosse Felder: 3 gelb, 2 rot, 2 blau, 1 grün. Wie gross ist P(rot oder grün)?</li>
+                <li>Zwei faire Würfel werden gleichzeitig geworfen. Wie gross ist die Wahrscheinlichkeit, dass die Augensumme 7 beträgt?</li>
+                <li>Eine Münze wird zweimal geworfen. Wie gross ist P(mindestens einmal Kopf)?</li>
+            </ol>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <ol style="list-style-type: lower-alpha;" class="ml-6 space-y-2">
+                    <li>Total: 5 + 3 + 2 = 10 Kugeln. P(blau) = 3/10 = <strong>0.3 = 30%</strong></li>
+                    <li>P(rot oder grün) = (2 + 1)/8 = <strong>3/8 = 37.5%</strong></li>
+                    <li>Mögliche Paare für Summe 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) = 6 günstige von 36 möglichen. P = 6/36 = <strong>1/6 ≈ 16.7%</strong></li>
+                    <li>Gegenereignis: P(kein Kopf) = P(ZZ) = ½ · ½ = ¼. Also P(mind. 1 Kopf) = 1 − ¼ = <strong>3/4 = 75%</strong></li>
+                </ol>
+            </div>
+        </details>
+
+        <!-- Übung 9: Proportionalität -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 9: Proportionalität & Sachaufgaben <span class="hard-badge">schwer</span></h3>
+            <ol class="list-alpha ml-6 space-y-2" style="list-style-type: lower-alpha;">
+                <li>4 Arbeiter brauchen 15 Tage für eine Arbeit. Wie viele Tage brauchen 6 Arbeiter? (umgekehrt proportional)</li>
+                <li>Für 250 g Mehl braucht man 3 Eier. Wie viele Eier braucht man für 1 kg Mehl? (direkt proportional)</li>
+                <li>Ein Auto verbraucht auf 100 km genau 6.5 Liter Benzin. Wie weit kommt es mit einem vollen Tank von 52 Litern?</li>
+                <li>Eine Badewanne wird durch einen Hahn in 12 Minuten gefüllt. Ein zweiter Hahn füllt sie in 18 Minuten. Wie lange dauert es, wenn beide Hähne gleichzeitig laufen?</li>
+            </ol>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <ol style="list-style-type: lower-alpha;" class="ml-6 space-y-3">
+                    <li>4 · 15 = 60 Personentage. 60 / 6 = <strong>10 Tage</strong></li>
+                    <li>1 kg = 1'000 g = 4 × 250 g. Also 4 × 3 = <strong>12 Eier</strong></li>
+                    <li>52 / 6.5 = 8. Also 8 × 100 = <strong>800 km</strong></li>
+                    <li>
+                        Hahn 1: 1/12 der Wanne pro Minute<br>
+                        Hahn 2: 1/18 der Wanne pro Minute<br>
+                        Zusammen: 1/12 + 1/18 = 3/36 + 2/36 = 5/36 der Wanne pro Minute<br>
+                        Zeit: 36/5 = <strong>7.2 Minuten = 7 Min. 12 Sek.</strong>
+                    </li>
+                </ol>
+            </div>
+        </details>
+
+        <!-- Übung 10: Gemischte schwere Aufgaben -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 10: Gemischte Prüfungsaufgaben <span class="hard-badge">schwer</span></h3>
+            <ol class="list-alpha ml-6 space-y-3" style="list-style-type: lower-alpha;">
+                <li>
+                    <strong>Textaufgabe Gleichung:</strong> In einer Klasse sind 30 Schüler. Es hat doppelt so viele Mädchen wie Jungen. Wie viele Jungen und wie viele Mädchen sind in der Klasse?
+                </li>
+                <li>
+                    <strong>Geometrie + Algebra:</strong> Der Umfang eines Rechtecks ist 46 cm. Die Länge ist 5 cm grösser als die Breite. Berechne Länge, Breite und Flächeninhalt.
+                </li>
+                <li>
+                    <strong>Pythagoras im Raum:</strong> Ein Quader hat die Masse l = 8 cm, b = 6 cm, h = 10 cm. Berechne die Raumdiagonale (von einer Ecke zur gegenüberliegenden Ecke).
+                </li>
+                <li>
+                    <strong>Termumformung:</strong> Faktorisiere: 12x² + 18x
+                </li>
+                <li>
+                    <strong>Bruchgleichung:</strong> Löse: (2x + 1)/3 − (x − 2)/4 = 2
+                </li>
+            </ol>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <ol style="list-style-type: lower-alpha;" class="ml-6 space-y-3">
+                    <li>
+                        x = Anzahl Jungen, 2x = Anzahl Mädchen<br>
+                        x + 2x = 30 → 3x = 30 → x = 10<br>
+                        <strong>10 Jungen und 20 Mädchen</strong>
+                    </li>
+                    <li>
+                        U = 2(l + b) = 46 → l + b = 23<br>
+                        l = b + 5<br>
+                        (b + 5) + b = 23 → 2b = 18 → b = 9 cm, l = 14 cm<br>
+                        A = 14 · 9 = <strong>126 cm²</strong>
+                    </li>
+                    <li>
+                        Schritt 1: Diagonale der Grundfläche: d₁ = √(8² + 6²) = √(100) = 10 cm<br>
+                        Schritt 2: Raumdiagonale: d = √(d₁² + h²) = √(100 + 100) = √200 = 10√2 ≈ <strong>14.14 cm</strong>
+                    </li>
+                    <li>
+                        12x² + 18x = <strong>6x(2x + 3)</strong>
+                    </li>
+                    <li>
+                        Hauptnenner = 12:<br>
+                        4(2x + 1) − 3(x − 2) = 24<br>
+                        8x + 4 − 3x + 6 = 24<br>
+                        5x + 10 = 24<br>
+                        5x = 14<br>
+                        <strong>x = 14/5 = 2.8</strong>
+                    </li>
+                </ol>
+            </div>
+        </details>
+
+        <!-- Übung 11: Konstruktion & besondere Punkte -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 11: Geometrie – Theoriefragen <span class="medium-badge">mittel</span></h3>
+            <ol class="list-alpha ml-6 space-y-2" style="list-style-type: lower-alpha;">
+                <li>Was ist der Unterschied zwischen Inkreis und Umkreis eines Dreiecks? Wie findet man deren Mittelpunkte?</li>
+                <li>Ein Dreieck hat die Winkel α = 65° und β = 45°. Berechne γ.</li>
+                <li>In einem Parallelogramm ist ein Winkel 72°. Bestimme alle vier Winkel.</li>
+                <li>Erkläre den Satz von Thales und gib ein Beispiel, wann er nützlich ist.</li>
+                <li>Ein Trapez hat die parallelen Seiten a = 15 cm und c = 9 cm. Die Mittelparallele hat welche Länge?</li>
+            </ol>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <ol style="list-style-type: lower-alpha;" class="ml-6 space-y-3">
+                    <li>
+                        <strong>Umkreis:</strong> Geht durch alle drei Ecken. Mittelpunkt = Schnittpunkt der drei <em>Mittelsenkrechten</em>.<br>
+                        <strong>Inkreis:</strong> Berührt alle drei Seiten von innen. Mittelpunkt = Schnittpunkt der drei <em>Winkelhalbierenden</em>.
+                    </li>
+                    <li>γ = 180° − 65° − 45° = <strong>70°</strong></li>
+                    <li>Gegenüberliegende Winkel sind gleich, nebeneinanderliegende ergänzen sich zu 180°. Also: 72°, 108°, 72°, 108°.</li>
+                    <li>
+                        <strong>Satz von Thales:</strong> Wenn der Durchmesser eines Kreises eine Seite eines Dreiecks bildet und die dritte Ecke auf dem Kreis liegt, ist der Winkel bei dieser Ecke immer 90°.<br>
+                        <strong>Nützlich:</strong> Zum Konstruieren eines rechten Winkels ohne Geodreieck oder um zu beweisen, dass ein Winkel 90° beträgt.
+                    </li>
+                    <li>Mittelparallele = (a + c) / 2 = (15 + 9) / 2 = <strong>12 cm</strong></li>
+                </ol>
+            </div>
+        </details>
+
+        <!-- Übung 12: Einheiten und Grössen -->
+        <div class="exercise-box p-4 rounded-lg mb-4">
+            <h3 class="font-bold mb-2">Aufgabe 12: Einheiten umwandeln</h3>
+            <p class="mb-3">Wandle um:</p>
+            <ol class="list-alpha ml-6 space-y-1" style="list-style-type: lower-alpha;">
+                <li>3.5 m² = _____ cm²</li>
+                <li>4'200 ml = _____ l</li>
+                <li>0.75 km = _____ m</li>
+                <li>2.5 dm³ = _____ cm³</li>
+                <li>1 h 45 min = _____ min</li>
+                <li>15'000 cm² = _____ m²</li>
+            </ol>
+        </div>
+        <details class="mb-6">
+            <summary class="text-success font-bold">✅ Lösung anzeigen</summary>
+            <div class="solution-box p-4 rounded-lg mt-2">
+                <ol style="list-style-type: lower-alpha;" class="ml-6 space-y-1">
+                    <li>3.5 × 10'000 = <strong>35'000 cm²</strong></li>
+                    <li>4'200 / 1'000 = <strong>4.2 l</strong></li>
+                    <li>0.75 × 1'000 = <strong>750 m</strong></li>
+                    <li>2.5 × 1'000 = <strong>2'500 cm³</strong></li>
+                    <li>60 + 45 = <strong>105 min</strong></li>
+                    <li>15'000 / 10'000 = <strong>1.5 m²</strong></li>
+                </ol>
+            </div>
+        </details>
+    </div>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- WEITERFÜHRENDE LINKS -->
+<!-- ============================================================ -->
+<section class="mb-16">
+    <h2 class="text-3xl font-bold mb-6">🔗 Weiterführende Links & Ressourcen</h2>
+    <div class="grid md:grid-cols-2 gap-4">
+        <a href="https://www.zh.ch/de/bildung/schulen/maturitaetsschule/zentrale-aufnahmepruefung/pruefung-fuer-das-kurzgymnasium.html" target="_blank" class="card bg-base-200 shadow hover:shadow-lg transition-shadow">
+            <div class="card-body">
+                <h3 class="card-title text-sm">📄 Offizielle Seite Kanton Zürich</h3>
+                <p class="text-xs">Alle offiziellen Informationen, Prüfungsarchiv und Anmeldung</p>
+            </div>
+        </a>
+        <a href="https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/bildung/schulen/maturitaetsschulen/zap/pr%C3%BCfungsanforderungen-zap/pruefungsanforderungen_zap2_zap3_ims_august2022.pdf" target="_blank" class="card bg-base-200 shadow hover:shadow-lg transition-shadow">
+            <div class="card-body">
+                <h3 class="card-title text-sm">📋 Offizielle Prüfungsanforderungen (PDF)</h3>
+                <p class="text-xs">Detaillierte Anforderungen ZAP2, ZAP3 und IMS</p>
+            </div>
+        </a>
+        <a href="https://gymivorbereitung-zuerich.ch/tipps/alte-pruefungen" target="_blank" class="card bg-base-200 shadow hover:shadow-lg transition-shadow">
+            <div class="card-body">
+                <h3 class="card-title text-sm">📝 Alte Prüfungen zum Üben</h3>
+                <p class="text-xs">Vergangene ZAP-Prüfungen mit Lösungen</p>
+            </div>
+        </a>
+        <a href="https://www.zh.ch/de/bildung/schulen/maturitaetsschule/zentrale-aufnahmepruefung.html" target="_blank" class="card bg-base-200 shadow hover:shadow-lg transition-shadow">
+            <div class="card-body">
+                <h3 class="card-title text-sm">🎓 Anmeldung zur ZAP</h3>
+                <p class="text-xs">Zentrale Aufnahmeprüfung – Anmeldeportal</p>
+            </div>
+        </a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center py-8 border-t">
+    <p class="text-sm text-gray-500">
+        Basierend auf den offiziellen Prüfungsanforderungen des Bildungsrats Kanton Zürich (gültig ab 1. August 2022).<br>
+        Quelle: <a href="https://www.zh.ch" class="link" target="_blank">zh.ch</a> – Zentrale Aufnahmeprüfung (ZAP2) für Kurzgymnasien.<br>
+        Erstellt als Lernhilfe. Keine Garantie auf Vollständigkeit. Offizielle Informationen unter zh.ch/zap.
+    </p>
+</footer>
+
+</div><!-- end max-w-6xl -->
+
+<!-- BACK TO TOP -->
+<a href="#" class="btn btn-circle btn-primary fixed bottom-6 right-6 shadow-lg no-print" title="Nach oben">↑</a>
+
+<!-- PROGRESS BAR SCRIPT -->
+<script>
+window.addEventListener('scroll', () => {
+    const bar = document.getElementById('progressBar');
+    const scrollTop = window.scrollY;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.width = (scrollTop / docHeight * 100) + '%';
+});
+</script>
+
+</body>
+</html>
